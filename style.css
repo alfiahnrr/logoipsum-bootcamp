@@ -1,0 +1,53 @@
+        body {
+        font-family: 'Inter', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Inter', sans-serif;
+        }
+        .navbar-brand{
+        color: #332775 !important; /* Pake !important biar nggak ketimpa warna default Bootstrap */
+        }
+
+        .navbar-brand img {
+        max-height: 34px; /* Batasi tinggi logo agar header gak jebol */
+        width: auto;      /* Biar lebarnya menyesuaikan (proposional) */
+        object-fit: contain;
+        }
+        .transition-up {
+            transition: transform 0.3s ease-in-out;
+        }
+        .transition-up:hover {
+            transform: translateY(-8px);
+        }
+
+        .hover-link:hover {
+        color: var(--bs-primary) !important; /* Warna kuning pas di-hover */
+        transition: 0.2s;
+        }
+        /* Custom Class untuk Tombol Card */
+        .btn-custom-purple {
+            background-color: #332775; 
+            color: #ffffff; /* Teks Putih agar kontras dan mudah dibaca (UX) */
+            border: none; /* Hapus border bawaan */
+            transition: all 0.3s ease; /* Animasi halus pas di-hover */
+        }
+        .btn-custom-yellow {
+            background-color: #F6FF45; 
+            color: #332775; /* Teks deep purple agar kontras dan mudah dibaca (UX) */
+            border: 6; 
+            border-color: #332775;
+            transition: all 0.3s ease; /* Animasi halus pas di-hover */
+        }
+        /* Efek Hover untuk Tombol (UX Feedback) */
+        .btn-custom-purple:hover {
+            background-color: #261d58; /* Warna ungu yang sedikit lebih gelap saat kursor menempel */
+            color: #ffffff; /* Tetap putih */
+            transform: scale(1.05); /* Sedikit membesar untuk memberi kesan interaktif */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Tambah bayangan tipis */
+        }
+        .text-highlight-yellow {
+        color: #F6FF45 !important; /* Pake !important biar nggak ketimpa warna default Bootstrap */
+        font-weight: 600; /* Opsional: biar teksnya lebih kelihatan */
+        }
